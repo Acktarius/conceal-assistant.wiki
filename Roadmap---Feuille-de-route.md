@@ -9,7 +9,7 @@ Task | Description | Deadline |
 - [x] _Research and Development : explore avenue to use React-js or Next-js for the front-end._finalize authenticate module_add Json Web Token_add Activate/Deactivate function for the Node and Miner | Dec 31 2022
 
 ## “Alpha” |
-- [ ] _Clean up code and optimize functions (middleware, routes, log events ), Harmonize CSS style with other Conceal project_Submit for testing to the CCX-Box Brainstorming group| Feb 15 2023 
+- [x] _Clean up code and optimize functions (middleware, routes, log events ), Harmonize CSS style with other Conceal project_Submit for testing to the CCX-Box Brainstorming group| Feb 15 2023 
 
 ## “Beta” |
 - [ ] _Fix bugs from Alpha_Add ability to modify user_ **Add feature to modify CCX mining address and pool URL **_Submit for Testing to the community | March 30 2023
