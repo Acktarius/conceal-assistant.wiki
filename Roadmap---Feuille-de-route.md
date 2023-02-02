@@ -12,7 +12,7 @@ Task | Description | Deadline |
 - [x] _Clean up code and optimize functions (middleware, routes, log events ), Harmonize CSS style with other Conceal project_Submit for testing to the CCX-Box Brainstorming group| Feb 15 2023 
 
 ## “Beta” |
-- [ ] _Fix bugs from Alpha_Add ability to modify user_ **Add feature to modify CCX mining address and pool URL **_Submit for Testing to the community | March 30 2023
+- [ ] _Fix bugs from Alpha_ **Add feature to modify CCX mining address and pool URL**  _Submit for Testing to the community | March 30 2023
 
 ## “General Release” |
 ***
@@ -21,4 +21,4 @@ Task | Description | Deadline |
 
 # PHASE II
 - [ ] 
-Integration | Creation of a Linux package including : guardian + wallet + miner + assistant | Summer 2023
+Integration | Creation of a Conceal-Assistant as a deb package + iso file for deployment including : guardian + wallet + miner + assistant | Summer 2023
