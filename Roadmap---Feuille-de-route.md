@@ -15,8 +15,6 @@ Task | Description | Deadline |
 - [x] _Fix bugs from Alpha_ Add feature to modify CCX mining address and pool URL  _**Submit for Testing to the community** | March 30 2023
 
 ## “General Release” |
-***
-
 - [ ] _Fix Bugs from Beta_Finalize general release | May 31 2023 
 
 # PHASE II
