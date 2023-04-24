@@ -15,8 +15,8 @@ Task | Description | Deadline |
 - [x] _Fix bugs from Alpha_ Add feature to modify CCX mining address and pool URL  _Submit for Testing to the community | March 30 2023
 
 ## “General Release” |
-- [x] _Fix Bugs from Beta &&  **Finalize general release**  | May 31 2023 
+- [x] _Fix Bugs from Beta &&  ****Finalize general release****  | May 31 2023 
 
 # PHASE II
 - [ ] 
-Integration | Creation of a Conceal-Assistant as a deb package + iso file for deployment including : guardian + wallet + miner + assistant | Summer 2023
+**Integration** | Creation of a Conceal-Assistant as a deb package + iso file for deployment including : guardian + wallet + miner + assistant | Summer 2023
