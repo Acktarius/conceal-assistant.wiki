@@ -20,4 +20,5 @@ Task | Description | Deadline |
 # PHASE II
 - [x] 
 **Integration** | Creation of a Conceal-Assistant as a deb package + **iso file for deployment including : guardian + wallet + miner + assistant** | July 2023
+
 [Ubuntu for Concealers](https://xchapscom.wordpress.com/ubuntu-for-concealers/)
