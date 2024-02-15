@@ -21,4 +21,7 @@ Task | Description | Deadline |
 - [x] 
 **Integration** | Creation of a Conceal-Assistant as a deb package + **iso file for deployment including : guardian + wallet + miner + assistant** | July 2023
 
+# PHASE III
+- [x] Windows Compatibility | February 2024
+
 [Ubuntu for Concealers](https://xchapscom.wordpress.com/ubuntu-for-concealers/)
